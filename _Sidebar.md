@@ -23,10 +23,7 @@
   - [[System Prompts]]
 
 ## 🔧 Troubleshooting
-- [[4.1 Common Issues]]
-- [[4.2 Plugin Loading]]
-- [[4.3 Updating Obsidian]]
-- [[4.4 Vault Index]]
+- [[4. Troubleshooting]]
 
 ## 🔗 Links
 - [GitHub Repository](https://github.com/glowingjade/obsidian-smart-composer)
