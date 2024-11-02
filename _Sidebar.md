@@ -1,4 +1,5 @@
 # Smart Composer Wiki
+[[Home]]
 
 ## 🚀 Getting Started
 - [[1.1 Installation]]
