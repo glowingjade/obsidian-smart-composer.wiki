@@ -12,7 +12,6 @@
 - [[2.2 Apply Edit]]
 - [[2.3 Vault Search (RAG)]]
 - [[2.4 Prompt Templates]]
-- [[2.5 Additional Features]]
 
 ## 🔧 Troubleshooting
 - [[3. Troubleshooting]]
