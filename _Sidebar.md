@@ -6,14 +6,14 @@
 - [[1.3 Commands and Hotkeys]]
 
 ## 📚 Features
-- [[3.1 Contextual Chat]]
-- [[3.2 Apply Edit]]
-- [[3.3 Vault Search (RAG)]]
-- [[3.4 Prompt Templates]]
-- [[3.5 Additional Features]]
+- [[2.1 Contextual Chat]]
+- [[2.2 Apply Edit]]
+- [[2.3 Vault Search (RAG)]]
+- [[2.4 Prompt Templates]]
+- [[2.5 Additional Features]]
 
 ## 🔧 Troubleshooting
-- [[4. Troubleshooting]]
+- [[3. Troubleshooting]]
 
 ## 🔗 Links
 - [GitHub Repository](https://github.com/glowingjade/obsidian-smart-composer)

@@ -15,7 +15,7 @@ Smart Composer is an Obsidian plugin that helps you write efficiently with AI by
 1. [[1.1 Installation]] (Beta or Manual)
 2. [[1.2 Initial Setup]]
 3. [[1.3 Commands and Hotkeys]]
-4. Start using the [[3.1 Contextual Chat]]!
+4. Start using the [[2.1 Contextual Chat]]!
 
 ## 🔗 Useful Links
 
@@ -26,4 +26,4 @@ Smart Composer is an Obsidian plugin that helps you write efficiently with AI by
 
 ## ❓ Need Help?
 
-Check out our [[4. Troubleshooting]] guide or visit our [GitHub Discussions](https://github.com/glowingjade/obsidian-smart-composer/discussions) page.
+Check out our [[3. Troubleshooting]] guide or visit our [GitHub Discussions](https://github.com/glowingjade/obsidian-smart-composer/discussions) page.
