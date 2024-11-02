@@ -17,7 +17,6 @@
 - [[3. Troubleshooting]]
 
 ## 🔗 Links
-- [GitHub Repository](https://github.com/glowingjade/obsidian-smart-composer)
 - [Report Issues](https://github.com/glowingjade/obsidian-smart-composer/issues)
 - [Feature Requests](https://github.com/glowingjade/obsidian-smart-composer/discussions/categories/ideas-feature-requests)
 - [Showcase](https://github.com/glowingjade/obsidian-smart-composer/discussions/categories/smart-composer-showcase) 
