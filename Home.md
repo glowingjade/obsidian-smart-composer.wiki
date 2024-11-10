@@ -12,7 +12,7 @@ Smart Composer is an Obsidian plugin that helps you write efficiently with AI by
 
 ## 🚀 Quick Start
 
-1. [[1.1 Installation]] (Beta or Manual)
+1. [[1.1 Installation]]
 2. [[1.2 Initial Setup]]
 3. [[1.3 Commands and Hotkeys]]
 4. Start using the [[2.1 Contextual Chat]]!
