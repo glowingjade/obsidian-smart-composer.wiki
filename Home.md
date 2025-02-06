@@ -5,10 +5,25 @@ Smart Composer is an Obsidian plugin that helps you write efficiently with AI by
 ## 🌟 Key Features
 
 - **Contextual Chat**: Chat with AI using specific files/folders as context - just type `@<fname>` to reference content
-- **Multimedia Context**: Add website links and YouTube videos as additional context
+- **Multimedia Context**: Add website links, images, and YouTube videos as additional context
+  - Website content is automatically extracted
+  - Upload, drag & drop, or paste images directly
+  - YouTube transcripts are automatically included
 - **Apply Edit**: Get AI-suggested edits and apply them with a single click
 - **Vault Search (RAG)**: Automatically find and use relevant notes from your vault
-- **Custom Models**: Use your preferred AI model (OpenAI, Anthropic, Groq) or run locally with Ollama
+- **Custom Models**: Use your own model by setting your API Key (stored locally). Supported providers:
+  - OpenAI
+  - Anthropic
+  - Google (Gemini)
+  - Groq
+  - DeepSeek
+  - OpenRouter
+  - Azure OpenAI
+  - Ollama
+  - LM Studio
+  - Any other OpenAI-compatible providers
+- **Custom System Prompts**: Define prompts that apply to every chat
+- **Prompt Templates**: Create reusable templates for common queries (type `/` in chat)
 
 ## 🚀 Quick Start
 
